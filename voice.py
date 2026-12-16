@@ -84,11 +84,7 @@ def run_alexa():
         song = command.replace("play", "")
         talk("palying " + song)
         pywhatkit.playonyt(song)
-    elif "time" in command:
-        time = datetime.datetime.now().strftime("%H:%M")
-        print(time)
-        talk("Current time is " + time)
-    
+  
     
     
 
