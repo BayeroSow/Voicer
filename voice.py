@@ -59,3 +59,50 @@ def run_alexa():
 
 while True:
     run_alexa()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+def run_alexa():
+    command = take_command()
+    print(command)
+    if "play" in command:
+        song = command.replace("play", "")
+        talk("palying " + song)
+        pywhatkit.playonyt(song)
+    elif "time" in command:
+        time = datetime.datetime.now().strftime("%H:%M")
+        print(time)
+        talk("Current time is " + time)
+    
+    elif "who the  heck is " in command:
+        person = command.replace("who the heck is ", "")
+        info = wikipedia.summary(person, 1)
+        print(info)
+        talk(info)
+    elif "date" in command:
+        talk("sorry I have headache")
+    elif "are  you single" in command:
+        talk("I'm in a relationship with wifi")
+    elif "joke" in command:
+        talk(pyjokes.get_joke())
+    else:
+        talk("please say the  command again.")
+
+
+while True:
+    run_alexa()
