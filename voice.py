@@ -103,6 +103,3 @@ def run_alexa():
     else:
         talk("please say the  command again.")
 
-
-while True:
-    run_alexa()
