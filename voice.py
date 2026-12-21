@@ -93,13 +93,7 @@ def run_alexa():
         time = datetime.datetime.now().strftime("%H:%M")
         print(time)
         talk("Current time is " + time)
-    
-    elif "who the  heck is " in command:
-        person = command.replace("who the heck is ", "")
-        info = wikipedia.summary(person, 1)
-        print(info)
-        talk(info)
-    
+  
 
 
 
