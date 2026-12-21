@@ -83,8 +83,6 @@ while True:
 
 
 def run_alexa():
-    command = take_command()
- 
      
 
 
